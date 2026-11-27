@@ -392,6 +392,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 466390956}
+  - component: {fileID: 466390957}
   m_Layer: 0
   m_Name: Pz IV H
   m_TagString: Untagged
@@ -414,6 +415,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &466390957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 466390955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d546090969fa3964cbc49c6a8de18ada, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CargarVehiculo
+  fichero: models/Pz IV H.glb
+  listo: 0
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -472,6 +487,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1419615475}
+  - component: {fileID: 1419615476}
   m_Layer: 0
   m_Name: Visor
   m_TagString: Untagged
@@ -494,6 +510,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1419615476
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1419615474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3de7096d8d216804bae98f3eb03f4232, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VisorDisparo
+  json: {fileID: 4900000, guid: 54ef3f687c716074aacb1b48af59110c, type: 3}
+  tanque: {fileID: 466390956}
+  aproximacion: 1.5
+  perforacion: 1.5
+  interior: 2
+  espera: 1
+  metrosAproximacion: 5
+  pausa: 0
+  avance: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
