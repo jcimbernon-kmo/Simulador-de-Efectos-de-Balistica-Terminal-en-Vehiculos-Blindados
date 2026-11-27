@@ -22,3 +22,16 @@ tools/*
 !tools/disparo.py
 docs/estado_completo.md
 tfg.md
+
+# Unity (src/Simulador): lo que Unity regenera al abrir el proyecto (#5)
+src/Simulador/[Ll]ibrary/
+src/Simulador/[Tt]emp/
+src/Simulador/[Oo]bj/
+src/Simulador/[Ll]ogs/
+src/Simulador/[Uu]ser[Ss]ettings/
+src/Simulador/[Bb]uild/
+src/Simulador/.vs/
+src/Simulador/.vscode/
+src/Simulador/*.csproj
+src/Simulador/*.sln
+src/Simulador/*.slnx
